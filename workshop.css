@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; }
+body { margin: 0; color: #17263a; background: #fff; font: 1rem/1.65 system-ui, sans-serif; }
+.container { width: min(100% - 2rem, 58rem); margin-inline: auto; }
+header { background: #142b43; color: #fff; padding: 2.25rem 0 2.5rem; }
+.project, header a { color: #d9ecfb; }
+.event { margin: 1.65rem 0 .4rem; color: #d9ecfb; }
+.title { font-size: clamp(1.85rem, 5vw, 3rem); font-weight: 720; line-height: 1.12; margin: 0; max-width: 22ch; }
+.subtitle { margin: .8rem 0 0; }
+nav { background: #f2f6fa; border-bottom: 1px solid #d7e1e9; }
+nav .container { display: flex; flex-wrap: wrap; gap: .25rem .4rem; padding-block: .55rem; }
+nav a { padding: .34rem .65rem; text-decoration: none; border-radius: .25rem; }
+nav a[aria-current] { color: #fff; background: #234b6b; }
+a { color: #15567d; text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid #b75210; outline-offset: 3px; }
+main { padding-block: 2rem 3rem; min-height: 45vh; }
+h1, h2 { line-height: 1.25; }
+h1 { margin-top: 0; font-size: 2rem; }
+h2 { margin-top: 1.65rem; font-size: 1.3rem; }
+.intro { font-size: 1.2rem; font-weight: 600; }
+.action { display: inline-block; padding: .45rem .8rem; border: 1px solid #15567d; border-radius: .25rem; text-decoration: none; }
+.topics li { margin-block: .35rem; }
+.organizers { padding: 0; list-style: none; }
+.organizers li { padding: .9rem 0; border-bottom: 1px solid #d7e1e9; }
+.organizers h2, .organizers p { margin: 0 0 .32rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .6rem .5rem; border-bottom: 1px solid #d7e1e9; text-align: left; vertical-align: top; }
+thead { background: #f2f6fa; }
+tbody th { white-space: nowrap; font-weight: 500; }
+.secondary { color: #425466; font-size: .925em; }
+footer { background: #f2f6fa; padding: 1.15rem 0; }
+footer .container { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.skip-link { position: absolute; top: .5rem; left: .5rem; padding: .4rem .7rem; background: #fff; transform: translateY(-150%); }
+.skip-link:focus { transform: none; }
+@media (max-width: 450px) { th, td { padding-inline: .35rem; } tbody th { font-size: .875rem; } }
+
+.contact-details { display: grid; grid-template-columns: max-content 1fr; gap: .25rem 1rem; margin: .65rem 0 1rem; }
+.contact-details dt { font-weight: 650; }
+.contact-details dd { margin: 0; overflow-wrap: anywhere; }
+.table-scroll { overflow-x: auto; }
+.table-scroll:focus-visible { outline: 3px solid #b75210; outline-offset: 3px; }
+.agenda { min-width: 36rem; }
